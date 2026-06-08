@@ -1,0 +1,42 @@
+{
+  "name": "astro-web-components",
+  "version": "1.0.0",
+  "description": "A repo for Astro web components based on the patterns established in the WAI APG, with test cases run in Vitest Browser Mode.",
+  "license": "ISC",
+  "author": "Baheya Khalifa",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "overrides": {
+    "eslint-plugin-jsx-a11y": {
+      "eslint": "$eslint"
+    },
+    "vitest-browser-astro": {
+      "astro": "$astro"
+    }
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@typescript-eslint/parser": "^8.60.1",
+    "eslint": "^10.4.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-astro": "^1.7.0",
+    "eslint-plugin-compat": "^7.0.2",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-perfectionist": "^5.9.0",
+    "lint-staged": "^17.0.7",
+    "prettier": "^3.8.3",
+    "prettier-plugin-astro": "^0.14.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.60.1"
+  },
+  "dependencies": {
+    "@vitest/browser-playwright": "^4.1.8",
+    "astro": "^6.4.4",
+    "playwright": "^1.60.0",
+    "vitest": "^4.1.8",
+    "vitest-browser-astro": "^0.2.0"
+  }
+}
